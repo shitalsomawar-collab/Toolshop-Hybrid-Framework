@@ -1,0 +1,1 @@
+{"uuid":"775922ed-5d87-4ab4-b9d9-1e58c64f402a","children":["39faa0fd-075e-4406-be11-d1d10afeeeca"],"befores":[{"name":"com.HybridFramework.Base.SetupDriver.setup()","status":"passed","statusDetails":{"known":false,"muted":false,"flaky":false},"stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1796815545435,"stop":1796815548471}],"afters":[]}

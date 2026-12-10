@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tests.HandToolProductTest">
+      <class name="runner.Runner">
         <methods>
-          <include name="setup"/>
-          <include name="tearDown"/>
-          <include name="verifyAddItemToCartandcheckout"/>
+          <include name="setUpClass"/>
+          <include name="tearDownClass"/>
+          <include name="runScenario" invocation-numbers="1 2 3 4 5 6 7 8 9 10 11 12 13 14"/>
         </methods>
-      </class> <!-- tests.HandToolProductTest -->
+      </class> <!-- runner.Runner -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

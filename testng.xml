@@ -9,6 +9,7 @@
       <class name="tests.RegistrationTest"/>
       <class name="tests.LoginTest"/>
        <class name="tests.HandToolProductTest"/>
+       <class name="tests.InvoiceTest"/>
        
     </classes>
   </test > <!-- Test -->

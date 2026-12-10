@@ -1,13 +1,17 @@
 
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+         xsi:schemaLocation="https://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.Toolshop</groupId>
-    <artifactId>com.Toolshop</artifactId>
+    <groupId>com.HybridFramework</groupId>
+    <artifactId>com.HybridFramework</artifactId>
     <version>0.0.1-SNAPSHOT</version>
+    
+    <properties>
+		<allure.version>3.0.0</allure.version>
+	</properties>
 
     <dependencies>
 
@@ -56,5 +60,49 @@
 			<artifactId>selenium-shutterbug</artifactId>
 			<version>1.6</version>
 		</dependency>
+		
+		<!-- Source: https://mvnrepository.com/artifact/io.cucumber/cucumber-java -->
+	<dependency>
+   		 <groupId>io.cucumber</groupId>
+   		 <artifactId>cucumber-java</artifactId>
+   		 <version>7.33.0</version>
+	</dependency>
+	<!--  Source: https://mvnrepository.com/artifact/io.cucumber/cucumber-testng  -->
+	<dependency>
+		<groupId>io.cucumber</groupId>
+		<artifactId>cucumber-testng</artifactId>
+		<version>7.33.0</version>
+	</dependency>
+<!--  Source: https://mvnrepository.com/artifact/io.qameta.allure/allure-cucumber-jvm  -->
+	<dependency>
+		<groupId>io.qameta.allure</groupId>
+		<artifactId>allure-cucumber7-jvm</artifactId>
+	</dependency>
     </dependencies>
+    <dependencyManagement>
+		<dependencies>
+		<dependency>
+		<groupId>io.qameta.allure</groupId>
+		<artifactId>allure-bom</artifactId>
+		<version>${allure.version}</version>
+		<type>pom</type>
+		<scope>import</scope>
+		</dependency>
+		</dependencies>
+	</dependencyManagement>
+    
+    <build>
+		<plugins>
+			<plugin>	
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-surefire-plugin</artifactId>
+				<version>3.5.2</version>
+				<configuration>
+				<suiteXmlFiles>
+					<suiteXmlFile>testng.xml</suiteXmlFile>
+				</suiteXmlFiles>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
 </project>
