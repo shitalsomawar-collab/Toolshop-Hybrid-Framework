@@ -16,13 +16,13 @@ import io.cucumber.java.en.When;
 
 public class RegistrationSteps {
 
-    RegistrationPage registration;
+    RegistrationPage registration = new RegistrationPage();
 
     @Given("User is on the registration page")
     public void user_is_on_the_registration_page() {
 
         // Initialize RegistrationPage
-        registration = new RegistrationPage();
+
 
         // Navigate to registration page
         registration.clickOnSignin();
