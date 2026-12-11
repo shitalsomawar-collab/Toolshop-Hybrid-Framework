@@ -1,0 +1,13 @@
+# Allure generated files
+allure-results/
+allure-report/
+
+# Maven generated files
+target/
+
+# TestNG generated files
+test-output/
+
+# IntelliJ files
+.idea/
+*.iml

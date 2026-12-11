@@ -1,1 +1,0 @@
-{"uuid":"b5427670-484f-4d76-a806-8a74a27602f3","children":["d8c12431-a6d3-4ac0-9d5b-3a075193b5ef"],"befores":[],"afters":[{"name":"com.HybridFramework.Base.SetupDriver.tearDown()","status":"passed","statusDetails":{"known":false,"muted":false,"flaky":false},"stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1796803405440,"stop":1796803406034}]}
